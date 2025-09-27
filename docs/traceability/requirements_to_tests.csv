@@ -1,0 +1,4 @@
+requirement_id,test_name
+REQ-001,encrypt_directed
+REQ-002,access_secure_regs
+REQ-003,dma_xfer

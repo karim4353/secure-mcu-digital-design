@@ -1,0 +1,2 @@
+metric,p50,p90,p99
+latency_cycles,9,11,13

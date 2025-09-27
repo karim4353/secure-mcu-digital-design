@@ -1,0 +1,4 @@
+sequence_name,description
+encrypt_directed,Directed encrypt sequence
+access_secure_regs,Register lock/unlock sequence
+dma_xfer,Directed DMA transfer

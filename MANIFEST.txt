@@ -1,0 +1,16 @@
+.github/ - directory with related artifacts
+CHANGELOG.md - top-level file
+CONTRIBUTING.md - top-level file
+LICENSE - top-level file
+README.md - top-level file
+SECURITY.md - top-level file
+design/ - directory with related artifacts
+docs/ - directory with related artifacts
+examples/ - directory with related artifacts
+formal/ - directory with related artifacts
+rtl/ - directory with related artifacts
+scripts/ - directory with related artifacts
+support/ - directory with related artifacts
+tb/ - directory with related artifacts
+tools/ - directory with related artifacts
+verification/ - directory with related artifacts

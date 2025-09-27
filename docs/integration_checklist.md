@@ -1,0 +1,2 @@
+- Verify reset polarity and clock domain crossings
+- Provide integration constraints to SoC integration team

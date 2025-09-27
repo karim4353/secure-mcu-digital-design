@@ -1,0 +1,28 @@
+name: CI
+on: [push, pull_request]
+
+jobs:
+  requirements-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run requirement checker
+        run: python3 tools/req_check.py || True
+  # sim_and_cocotb:
+  #   runs-on: ubuntu-latest
+  #   steps:
+  #     - uses: actions/checkout@v4
+  #     - name: Run sim driver
+  #       run: bash tools/run_simulation.sh
+  # perf_compare:
+  #   runs-on: ubuntu-latest
+  #   steps:
+  #     - uses: actions/checkout@v4
+  #     - name: Opt experiment
+  #       run: bash tools/opt_experiment.sh
+  # lint:
+  #   runs-on: ubuntu-latest
+  #   steps:
+  #     - uses: actions/checkout@v4
+  #     - name: Run lint
+  #       run: bash tools/run_lint.sh

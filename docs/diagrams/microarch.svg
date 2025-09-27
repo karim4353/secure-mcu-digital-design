@@ -1,0 +1,1 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='400' height='120'><rect x='10' y='10' width='380' height='100' fill='#eee' stroke='#333'/><text x='20' y='35'>microarch: top -> crypto_accel, secure_boot_ctrl, dma_if, clk_gate</text></svg>

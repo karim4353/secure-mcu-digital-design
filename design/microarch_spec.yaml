@@ -1,0 +1,13 @@
+modules:
+  - name: top_secure_ip
+    type: top
+    children: [crypto_accel, secure_boot_ctrl, dma_if, clk_gate]
+  - name: crypto_accel
+    type: datapath
+    params: {data_width: 32, pipeline_stages: 2}
+  - name: secure_boot_ctrl
+    type: control
+  - name: dma_if
+    type: interface
+  - name: clk_gate
+    type: infrastructure

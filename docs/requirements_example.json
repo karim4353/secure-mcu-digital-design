@@ -1,0 +1,26 @@
+{
+  "project_name": "$[PLACEHOLDER]_secure_mcu",
+  "requirements": [
+    {
+      "id": "REQ-001",
+      "desc": "Crypto-like block function (behavioral stub)",
+      "target": "encrypt/decrypt",
+      "priority": "MUST"
+    },
+    {
+      "id": "REQ-002",
+      "desc": "Interfaces: APB-like control, AXI-lite data",
+      "priority": "MUST"
+    },
+    {
+      "id": "REQ-003",
+      "desc": "Performance target (freq): 100MHz @ $[PLACEHOLDER] process",
+      "priority": "SHOULD"
+    },
+    {
+      "id": "REQ-004",
+      "desc": "Power target (idle): 1mW @ $[PLACEHOLDER] voltage",
+      "priority": "SHOULD"
+    }
+  ]
+}
